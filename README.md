@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:14532d,100:22c55e&height=220&section=header&text=PROGRAMMERCITO&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=software%20%7C%20ideas%20%7C%20caos%20creativo&descAlignY=60&descSize=18" width="100%" alt="Programmercito" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:14532d,100:22c55e&height=220&section=header&text=PROGRAMMERCITO&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=software%20%7C%20ideas%20%7C%20soluciones&descAlignY=62&descSize=18" width="100%" alt="Programmercito" />
 
 # 👋 Hola, soy Joaquín
 
